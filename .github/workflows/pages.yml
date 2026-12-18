@@ -1,0 +1,56 @@
+name: Deploy pack to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pack/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # packwiz has no tagged releases; build it from source instead of relying on
+      # the nightly.link mirror, which has returned 500s and blocked deploys.
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Check that index.toml is up to date
+        run: |
+          cd pack
+          "$(go env GOPATH)/bin/packwiz" refresh
+          if ! git diff --quiet -- index.toml pack.toml; then
+            echo "::error::index.toml or pack.toml is stale. Run 'packwiz refresh' locally and commit the result."
+            git diff -- index.toml pack.toml
+            exit 1
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pack
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

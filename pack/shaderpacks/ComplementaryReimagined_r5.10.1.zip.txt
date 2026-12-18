@@ -1,0 +1,20 @@
+#Complementary Reimagined settings shipped by the pack: "Low" profile, smooth (Unbound-style) water, reduced lava fog, thin Nether Storm with a 32-chunk Nether view limit.
+#Raise the profile in game under Video Settings > Shader Packs > Shader Pack Settings.
+SHADOW_QUALITY=0
+shadowDistance=96.0
+WATER_REFLECT_QUALITY=2
+BLOCK_REFLECT_QUALITY=1
+LIGHTSHAFT_QUALI_DEFINE=0
+SSAO_QUALI_DEFINE=2
+FXAA_DEFINE=-1
+DETAIL_QUALITY=2
+CLOUD_QUALITY=2
+ANISOTROPIC_FILTER=0
+COLORED_LIGHTING=0
+WORLD_SPACE_REFLECTIONS=-1
+ENTITY_SHADOW=-1
+RAIN_PUDDLES=0
+LESS_LAVA_FOG=true
+WATER_STYLE_DEFINE=3
+NETHER_VIEW_LIMIT=512.0
+NETHER_STORM_I=0.10

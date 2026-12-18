@@ -1,0 +1,13 @@
+name = "Lava Clear View"
+filename = "LavaClearView-1.20.1-forge-7.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bvBMEY9d/versions/GKV9yz3Z/LavaClearView-1.20.1-forge-7.0.0.jar"
+hash-format = "sha512"
+hash = "0ec8db28cd4e7ab5cbafc5a1f9a074a16456d3aead1e3d7b934851cf9cf2e91b9e39ab68021ec2f0dd6c837091cacb184b0b7f9128a0c582de590cf5db7c4534"
+
+[update]
+[update.modrinth]
+mod-id = "bvBMEY9d"
+version = "GKV9yz3Z"
