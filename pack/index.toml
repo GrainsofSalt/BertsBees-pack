@@ -26,6 +26,10 @@ file = "config/tectonic.json"
 hash = "d23bfbe92976fae1eb99750ead6cc20009c471d234c817785df345a2717c4870"
 
 [[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
+
+[[files]]
 file = "mods/alexs-mobs.pw.toml"
 hash = "e1016eb125a5a41a10f80847eb00affae0e539e703846f303949ed5d82b7f1bf"
 metafile = true
