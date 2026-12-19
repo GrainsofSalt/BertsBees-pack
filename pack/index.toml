@@ -89,6 +89,11 @@ hash = "053abf86370543c8a257205ee12332db38ab0d856782cd7cbd7193d4a2974d06"
 metafile = true
 
 [[files]]
+file = "mods/cognition.pw.toml"
+hash = "1d5a7ab815f78ea57481a8fa04d3006393b7c3bdc89e9e3da8148aa0e1b8a05d"
+metafile = true
+
+[[files]]
 file = "mods/corpse.pw.toml"
 hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
 metafile = true
