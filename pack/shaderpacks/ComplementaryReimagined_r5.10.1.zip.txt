@@ -1,4 +1,4 @@
-#Complementary Reimagined settings shipped by the pack: "Low" profile, smooth (Unbound-style) water, reduced lava fog, thin Nether Storm with a 32-chunk Nether view limit.
+#Complementary Reimagined settings shipped by the pack: "Low" profile, smooth (Unbound-style) water, reduced lava fog, thin Nether Storm with a 32-chunk Nether view limit, Glowing Ores forced on (for the Visible Ores resource pack).
 #Raise the profile in game under Video Settings > Shader Packs > Shader Pack Settings.
 SHADOW_QUALITY=0
 shadowDistance=96.0
@@ -18,3 +18,4 @@ LESS_LAVA_FOG=true
 WATER_STYLE_DEFINE=3
 NETHER_VIEW_LIMIT=512.0
 NETHER_STORM_I=0.10
+GLOWING_ORE_MASTER=2

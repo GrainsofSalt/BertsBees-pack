@@ -1,0 +1,13 @@
+name = "Visible Ores"
+filename = "VisibleOres2.10.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FsygnwFm/versions/DQ9qJ9oP/VisibleOres2.10.zip"
+hash-format = "sha512"
+hash = "bbf5f5f2ada82acf7c55e0c05e085b6b8c8f73e1be45771be7384ba5e42f2b343859ce9e3f961021087adf1b2e8a56ed008e4a74dcbcd8e2c391c3931dd0ed65"
+
+[update]
+[update.modrinth]
+mod-id = "FsygnwFm"
+version = "DQ9qJ9oP"

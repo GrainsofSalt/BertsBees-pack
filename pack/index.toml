@@ -404,8 +404,13 @@ hash = "35e69603e8b8b3c999f2054d34949578088c40d0042e13678fd1f85d793add34"
 metafile = true
 
 [[files]]
+file = "resourcepacks/visible-ores.pw.toml"
+hash = "8d4546e14b80024985f440984372677abfff9960a2ea23086c3a6db1dd7762df"
+metafile = true
+
+[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
-hash = "cdb763e9afaa03ff134b7038ef0dfe6c5bfe7fb858af66d57f76c75a932c5b7f"
+hash = "1a6e674d0a00e5aac086a9b1d94c2f82893690f5f3365fe14cd39eefc05308ad"
 preserve = true
 
 [[files]]
