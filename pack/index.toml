@@ -215,7 +215,7 @@ metafile = true
 
 [[files]]
 file = "mods/lava-clear-view.pw.toml"
-hash = "8a71abe5081912c5694faff2c80c6298179c10e1f76c074a38ba2134781d119f"
+hash = "72ffbf8cbdd77a46ef0f456b14463abfe4fbd16d2010967f8375d865bb31292e"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 name = "Lava Clear View"
 filename = "LavaClearView-1.20.1-forge-7.0.0.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/bvBMEY9d/versions/GKV9yz3Z/LavaClearView-1.20.1-forge-7.0.0.jar"
