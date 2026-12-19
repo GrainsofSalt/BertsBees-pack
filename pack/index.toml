@@ -5,6 +5,10 @@ file = "config/carryon-common.toml"
 hash = "cd4d3d186f02e5c839ac4798acbfe2de2c2279311b3ce538a182e2e57ddb8170"
 
 [[files]]
+file = "config/curios-common.toml"
+hash = "03a84876b2a7079ab7942b341d346e64d23275d5f4555b3710a87699ac4761cf"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "8a3e80fbe720756999b14ac5cacc36bbc1ba93b977b1c9a06dc349f887c78afc"
 

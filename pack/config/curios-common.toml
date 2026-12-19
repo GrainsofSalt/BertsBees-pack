@@ -1,0 +1,7 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+#Bert's Bees: two of every accessory slot (Andrew, 2026-12-18). hands, ring and rings are
+#already 2 from their mods; back (backpack) and spellbook stay 1. Loaded server-side and
+#synced to clients.
+slots = ["id=head;operation=SET;size=2", "id=necklace;operation=SET;size=2", "id=belt;operation=SET;size=2", "id=feet;operation=SET;size=2", "id=waist;operation=SET;size=2", "id=talisman;operation=SET;size=2"]
