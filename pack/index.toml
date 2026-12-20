@@ -226,6 +226,11 @@ hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
 metafile = true
 
 [[files]]
+file = "mods/jrftl.pw.toml"
+hash = "72e99142fbc1070fc3ae5957e7de58db91ae124a2ded9682c2fc17c42d89ced9"
+metafile = true
+
+[[files]]
 file = "mods/jump-over-fences.pw.toml"
 hash = "39d576bdf14b906a1e6b11154473f5fb9444919aed049f3841779c9afce65359"
 metafile = true
