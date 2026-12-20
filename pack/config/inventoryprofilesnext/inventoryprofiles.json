@@ -1,0 +1,10 @@
+{
+    "ModSettings": {
+        "first_run": false,
+        "enable_updates_check": false
+    },
+    "AutoRefillSettings": {
+        "visual_durability_notification": false,
+        "audio_durability_notification": false
+    }
+}

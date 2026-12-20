@@ -1,12 +1,12 @@
 name = "Bert's Bees"
 author = "Andrew"
-version = "0.16.2"
+version = "0.17.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "64bd5f55051e07f1c61fa6d918ca21c7c913698baa0ae1fc56784d5c363bdfe3"
+hash = "1e3d4e1c5312a35ea17ad6ec5d561ecd5e70336c81a7f30f0da60d11cce2da03"
 
 [versions]
 forge = "47.4.28"

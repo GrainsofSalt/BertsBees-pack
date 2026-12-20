@@ -21,6 +21,10 @@ file = "config/iceandfire-common.toml"
 hash = "282a71861ce0201090bb10f7a9a6f593962ed5cbe274d1a41580f4625f6eaf11"
 
 [[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "bf9bed3150a20b76d85a4c0540af742f817dd4e8ac608214934ffdabe4252994"
+
+[[files]]
 file = "config/oculus.properties"
 hash = "be351966d4c47991bb9cea2c77872ad7b4c9ed6f6b21392f0a399ccec9e64d4e"
 preserve = true
@@ -194,6 +198,11 @@ metafile = true
 [[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "e87e55d35c6a335f35329b1356c8c40589f6b955b4933614f03d6c8b747f1476"
+metafile = true
+
+[[files]]
+file = "mods/iron-chests.pw.toml"
+hash = "583428d127b24cd72904f4f10a4dc2693286dc92da2fcc922c60fb05d3c7b9dc"
 metafile = true
 
 [[files]]
